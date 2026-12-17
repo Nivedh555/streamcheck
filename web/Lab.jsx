@@ -5,6 +5,7 @@ import {
   MessageSquare, Play, Search, ShieldCheck, ShieldAlert, Terminal, Upload, X,
 } from 'lucide-react';
 import './lab.css';
+import { reports, rememberReport } from './reports.mjs';
 
 const failing = row => ['persistent', 'regression'].includes(row.verdict);
 const runPath = id => `/api/runs/${encodeURIComponent(id)}`;
@@ -156,7 +157,7 @@ export default function Lab({ onBack, onTry }) {
     try {
       let id = input;
       if (action === 'history') {
-        const items = await request('/api/history', signal);
+        const items = import.meta.hosted ? [...reports] : await request('/api/history', signal);
         if (signal.aborted) return;
         if (!Array.isArray(items)) throw new Error('Invalid run history.');
         setHistory(items);
@@ -165,7 +166,7 @@ export default function Lab({ onBack, onTry }) {
       }
       const result = action === 'import' ? await request('/api/import', signal, await input.text())
         : action === 'run' ? await request('/api/runs', signal, '{}')
-        : await request(runPath(id), signal);
+        : import.meta.hosted ? reports.find(item => item.id === id) : await request(runPath(id), signal);
       if (signal.aborted) return;
       if (!result?.summary || !Array.isArray(result.rows) || !result.rows.length ||
           result.rows.some(r => !r?.old || !r.new || !r.fixedOld || !r.fixedNew || !Array.isArray(r.evidence))) {
@@ -173,6 +174,11 @@ export default function Lab({ onBack, onTry }) {
       }
       setReport(result);
       if (action === 'run' || action === 'import') {
+        if (import.meta.hosted) {
+          rememberReport(result);
+          setHistory([...reports]);
+          return;
+        }
         const { id, createdAt, summary } = result;
         setHistory(items => [{ id, createdAt, summary }, ...items.filter(item => item.id !== id)]);
       }
@@ -198,18 +204,18 @@ export default function Lab({ onBack, onTry }) {
         <div><h1><span><Activity /></span> StreamCheck</h1>
           <p>Replay chatbot tool calls and verify recovery across AI SDK versions.</p></div>
         <div className="sc-actions">
-          <input ref={fileInput} type="file" hidden accept=".json,application/json" onChange={event => {
+          {!import.meta.hosted && <><input ref={fileInput} type="file" hidden accept=".json,application/json" onChange={event => {
             const file = event.target.files?.[0];
             event.target.value = '';
             if (file) load('import', file);
           }} />
-          <button type="button" disabled={!!busy} onClick={() => fileInput.current.click()}><Upload /> Import JSON</button>
+          <button type="button" disabled={!!busy} onClick={() => fileInput.current.click()}><Upload /> Import JSON</button></>}
           <button type="button" className="sc-primary" disabled={!!busy} onClick={() => load('run')}><Play fill="currentColor" /> Run checks</button>
         </div>
       </div>
       <div className="sc-line sc-info">
         <p>Real Vercel AI SDK · Synthetic provider events. In the shop, <code>saveNote</code> stores a wishlist product ID. The adapter reports interrupted calls as errors so nothing is written and chat can continue.</p>
-        <span>Import sanitized traces only · <a href="/sample.json" download><FileJson /> sample.json</a></span>
+        <span>{import.meta.hosted ? 'Last five runs in this tab until reload. Import is local only.' : 'Import sanitized traces only'} · <a href="/sample.json" download><FileJson /> sample.json</a></span>
       </div>
       <div className="sc-line sc-toolbar">
         <label><History /><select aria-label="Run history" disabled={!!busy || !history.length} value={report?.id ?? ''} onChange={e => load('open', e.target.value)}>
@@ -225,7 +231,7 @@ export default function Lab({ onBack, onTry }) {
       </div>}
       {report ? <Results key={report.id} report={report} onTry={onTry} /> : !busy && !error && <div className="sc-panel sc-empty">
         <Layers /><h2>{history.length ? 'Select a run' : 'No runs yet'}</h2>
-        <p>Choose Run checks to replay the default scenarios, or import a sanitized JSON trace.</p>
+        <p>Choose Run checks to replay the default scenarios{!import.meta.hosted && ', or import a sanitized JSON trace'}.</p>
       </div>}
     </div>
   </div>;

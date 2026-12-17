@@ -1,22 +1,12 @@
-import { z } from 'zod';
+import { chatSchema, save } from './catalog-chat.mjs';
 import { answer, catalog } from './market.mjs';
-import { replay } from './replay.mjs';
 import { consult } from './review.mjs';
 import { history, readReport } from './run.mjs';
 import { enqueue } from './queue.mjs';
 import { parseUpload } from './import.mjs';
 import { requestSchema } from './cases.mjs';
 
-const chatSchema=z.object({message:z.string().trim().min(1).max(350),context:z.array(z.string().max(50)).max(10).default([]),
-  mode:z.enum(['normal','interrupted','repaired']).default('normal'),live:z.boolean().default(false)}).strict();
 let busy=false;
-async function save(result,mode){
-  const {state,executions,next,version}=await replay({reason:mode==='normal'?'stop':'length',repaired:mode!=='interrupted',note:result.ids[0]});
-  const trace={state,executions,next,version};
-  if (state==='output-available' && executions===1) return {...result,trace};
-  const text=state==='output-error'?'The save was interrupted. Nothing was added. You can retry.':'Saving…';
-  return {...result,text,trace};
-}
 export async function chat(input){
   const req=chatSchema.parse(input);
   const result=answer(req);

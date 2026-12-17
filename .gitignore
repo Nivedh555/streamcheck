@@ -11,3 +11,5 @@ runs/*
 .scannerwork/
 coverage/
 *.log
+/dist/
+.vercel/

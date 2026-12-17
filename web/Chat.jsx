@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Activity, ArrowUp, Check, ChevronRight, Heart, Sparkles, X } from 'lucide-react';
 import './chat.css';
+import { rememberReport } from './reports.mjs';
 import { animate } from 'animejs';
 import { Photo } from './Photo.jsx';
 
@@ -54,6 +55,7 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
       if (runChecks) {
         const result = await post('/api/runs', {}, signal);
         if (signal.aborted) return;
+        if (import.meta.hosted) rememberReport(result);
         setReport(true);
         const row = result.rows?.find(r => r.reason === 'length');
         if (row?.verified !== true || row.fixedNew?.next !== 'accepted') {
@@ -148,7 +150,7 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
         <div className="mira-reply" key={index}>
           <div className="mira-bubble">
             <span className="mira-sr">Mira: </span>{item.text}
-            {item.fallback && <small>Live AI unavailable · Answered locally</small>}
+            {!import.meta.hosted && item.fallback && <small>Live AI unavailable · Answered locally</small>}
           </div>
           {item.ids.map(id => {
             const product = products.find(p => p.id === id);
@@ -180,11 +182,11 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
     </div>
     <footer>
       <div className="mira-options">
-        <button role="switch" aria-checked={live} aria-describedby="mira-mode" disabled={disabled}
-          onClick={() => setLive(!live)}><span />Live AI</button>
+        {import.meta.hosted ? <strong>Catalog mode</strong> : <button role="switch" aria-checked={live} aria-describedby="mira-mode" disabled={disabled}
+          onClick={() => setLive(!live)}><span />Live AI</button>}
         <button disabled={disabled} onClick={() => send(demo, 'interrupted')}><Activity size={14} />Test interrupted save</button>
       </div>
-      <small id="mira-mode">{!live && 'Local search. '}Live AI sends your question and selected products to Tirion. No tools.</small>
+      <small id="mira-mode">{import.meta.hosted ? 'Catalog answers only. Saves use the real AI SDK with simulated provider events.' : <>{!live && 'Local search. '}Live AI sends your question and selected products to Tirion. No tools.</>}</small>
       <form onSubmit={event => {
         event.preventDefault();
         if (!disabled && draft.trim()) {
