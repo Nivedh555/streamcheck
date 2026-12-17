@@ -5,7 +5,7 @@
   "description": "Replay chatbot failures across AI SDK versions and verify a safe recovery.",
   "type": "module",
   "engines": {
-    "node": ">=22.18.0"
+    "node": "24.x"
   },
   "license": "MIT",
   "dependencies": {

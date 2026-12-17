@@ -1,5 +1,11 @@
 # Hosting StreamCheck
 
+## Vercel demo
+
+Use Node.js 24.x in the Vercel project to match `engines.node` in `package.json`. Deploy from the root of a clean Git archive. Include `api/`, `src/`, `data/`, `public/`, `web/`, both npm manifests and `vercel.json`. Vercel builds `dist/` with `npm run build -- --hosted` and serves the API through `api/index.mjs`.
+
+The demo needs no credentials. Keep `.env*`, local checkpoints, run reports and logs out of the upload. `.vercelignore` excludes known local files, so check the archive for other private files before deploying.
+
 ## Short check
 
 In GitHub Actions, select **StreamCheck** and choose **Run workflow** on `main`. Pushes to `main` also trigger a check. The daily check is scheduled for `02:17` India time or `20:47` UTC the previous day.

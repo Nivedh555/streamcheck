@@ -2,9 +2,17 @@
 
 **Did the action run, and can the customer keep chatting?** Morrow is a React marketplace with 52 sample listings. Its assistant, Mira, can compare products and add one to a wishlist. StreamCheck reproduces a stuck save against two pinned AI SDKs, tests an application repair and writes a morning report.
 
+## Demo for judges
+
+Start with the [interrupted save](https://streamcheck-ruddy.vercel.app/#demo), then explore the [storefront](https://streamcheck-ruddy.vercel.app/#shop) and [dashboard](https://streamcheck-ruddy.vercel.app/#lab). See [GitHub Actions](https://github.com/Nivedh555/streamcheck/actions) for workflow runs.
+
+**Hosted demo:** No sign-in required. Mira gives deterministic responses from the catalog. Reports stay in the current tab only.
+
+**Local only:** Imports, optional Tirion model access and overnight logs.
+
 ## Run it locally
 
-Use Node.js 22.18+ on the 22 line or Node 24 LTS, npm and Git. Tested with Node 24 on Windows. Run from the project root in PowerShell. On macOS or Linux replace `npm.cmd` with `npm`.
+Use Node.js 24.x, npm and Git. Tested with Node 24 on Windows. Run from the project root in PowerShell. On macOS or Linux replace `npm.cmd` with `npm`.
 
 ```powershell
 npm.cmd ci --ignore-scripts
