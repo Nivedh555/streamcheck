@@ -2,13 +2,21 @@
 
 **Did the action run, and can the customer keep chatting?** Morrow is a React marketplace with 52 sample listings. Its assistant, Mira, can compare products and add one to a wishlist. StreamCheck reproduces a stuck save against two pinned AI SDKs, tests an application repair and writes a morning report.
 
-## Demo for judges
+## How it works
 
-Start with the [interrupted save](https://streamcheck-ruddy.vercel.app/#demo), then explore the [storefront](https://streamcheck-ruddy.vercel.app/#shop) and [dashboard](https://streamcheck-ruddy.vercel.app/#lab). See [GitHub Actions](https://github.com/Nivedh555/streamcheck/actions) for workflow runs.
+A customer asks Mira, “Save Arc Headphones” A controlled interruption stops the save before it writes anything, but chat gets stuck and won’t accept another message.
 
-**Hosted demo:** No sign-in required. Mira gives deterministic responses from the catalog. Reports stay in the current tab only.
+Omega’s **Tester** replays the same interruption on both AI SDK versions. Both fail the same way. **Investigator** then checks a prewritten recovery adapter on both versions. It restores chat and tells the customer the item wasn’t saved, without automatically retrying.
 
-**Local only:** Imports, optional Tirion model access and overnight logs.
+| Stage | Observed wishlist writes | Next message works? |
+| --- | ---: | --- |
+| Before recovery | 0 | No |
+| After recovery | 0 | Yes |
+| After the customer selects **Retry save** | 1 | Yes |
+
+The customer can now ask “What’s its price?” and Mira answers about Arc Headphones.
+
+The **hosted version** needs no sign-in, gives deterministic catalog answers and keeps reports only in the current tab. Imports, optional Tirion model access and overnight logs are **local only**.
 
 ## Run it locally
 
@@ -20,7 +28,7 @@ npm.cmd test
 npm.cmd start
 ```
 
-The start command builds React and serves [Morrow](http://127.0.0.1:4387/#shop) on this PC. Use the numeric loopback address. No key or database service is required for the local demo. For a different port or the cloud check, copy `.env.example` to `.env` and edit the copy. Restart after changing settings. Never commit secrets.
+The start command builds React and serves Morrow on this PC. Enter `127.0.0.1:4387` in your browser. No key or database service is required for the local demo. For a different port or the cloud check, copy `.env.example` to `.env` and edit the copy. Restart after changing settings. Never commit secrets.
 
 ## Explore the storefront
 
@@ -28,13 +36,15 @@ Browse six departments or press `/` to search. Try `sneakers up to ₹4,799` to 
 
 The carousel links to the Audio, Sneakers and Home collections. Use the arrows or dots, swipe horizontally or focus the carousel and press the left or right arrow key. Slides change only when you choose and switch instantly with reduced motion enabled.
 
-## Try the demo
+## Test an interrupted save
 
-1. Open [Morrow](http://127.0.0.1:4387/#shop) and select **Ask Mira**. Try “Headphones under ₹10,000” or “Compare Arc and Moss”. The shopping assistant uses the same catalog as the store. Checkout is simulated. The browser stores wishlist IDs locally.
-2. Start with Arc Headphones absent from the wishlist. Click **Test interrupted save** or open [the interrupted conversation](http://127.0.0.1:4387/#demo) directly. The direct link triggers the controlled interruption automatically. Expand **Save details** to see zero executions and a blocked next turn.
-3. Click **Run StreamCheck**. It actually runs the comparisons and checks a prewritten adapter. The repaired conversation says the item was never saved. It does not retry by itself.
-4. Select **Retry save**, ask a follow-up question, then check the wishlist for one Arc entry. The mock tool records execution in the replay. A successful normal save also updates the browser's deduplicated wishlist. This is a local demonstration, with no payment or remote writes.
-5. Open the [developer dashboard](http://127.0.0.1:4387/#lab) to compare original and repaired results, matched evidence, timestamps and previous runs.
+1. Check that your wishlist does not already include Arc Headphones, then select **Ask Mira** in Morrow.
+2. Select **Test interrupted save** and expand **Save details** to see why chat is stuck.
+3. Select **Run StreamCheck** and read Mira’s recovery message.
+4. Select **Retry save**, ask "What’s its price?" and check that Arc Headphones appears once in your wishlist.
+5. Close the chat and select **StreamCheck** to compare results, review matched evidence and see timestamps and previous runs.
+
+Mira uses the store’s catalog. The replay counts mock tool executions. Normal saves store unique wishlist IDs in the browser. Checkout is simulated, with no payments or remote writes.
 
 ## What the agents do
 
@@ -75,7 +85,7 @@ A restart can recover an unfinished batch, but starts a fresh continuous six-hou
 
 ## SonarQube Cloud and submission
 
-Run the event’s unmodified SonarQube Cloud analysis on the published main branch. Set `SONAR_PROJECT_KEY` and a read-capable `SONAR_TOKEN` locally in `.env`, then run `npm.cmd run demo` from a clean checkout. The verifier reads the latest main analysis from sonarcloud.io, checks the full Git revision and looks up that analysis’s quality gate. Missing settings, dirty files, stale analysis, network errors and non-OK results keep the release on hold. This integration reads results. It does not initiate a scan, change gate settings, push or merge.
+Run the event’s unmodified SonarQube Cloud analysis on the published main branch. See [GitHub Actions](https://github.com/Nivedh555/streamcheck/actions) for workflow runs. Set `SONAR_PROJECT_KEY` and a read-capable `SONAR_TOKEN` locally in `.env`, then run `npm.cmd run demo` from a clean checkout. The verifier reads the latest main analysis from sonarcloud.io, checks the full Git revision and looks up that analysis’s quality gate. Missing settings, dirty files, stale analysis, network errors and non-OK results keep the release on hold. This integration reads results. It does not initiate a scan, change gate settings, push or merge.
 
 Follow the [Night Shift rules](https://www.wemakedevs.org/hackathons/nightshift/rules) and [submission page](https://www.wemakedevs.org/hackathons/nightshift). Before submission, review asset permissions, publish a licensed repository, verify the real main-branch gate, attach a continuous live run and separate restart evidence, record the demo and complete the required feedback. [Build plan](PLAN.md) · [Research and demo strategy](docs/Strategy.md).
 
