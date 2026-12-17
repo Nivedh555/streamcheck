@@ -14,6 +14,12 @@ npm.cmd start
 
 The start command builds React and serves [Morrow](http://127.0.0.1:4387/#shop) on this PC. Use the numeric loopback address. No key or database service is required for the local demo. For a different port or the cloud check, copy `.env.example` to `.env` and edit the copy. Restart after changing settings. Never commit secrets.
 
+## Explore the storefront
+
+Browse six departments or press `/` to search. Try `sneakers up to ₹4,799` to find Puma Future Rider Trainers and Sports Sneakers Off White & Red. Filter by seller, price or rating and sort by price or rating. Open a product, save it to your wishlist or add it to your cart.
+
+The carousel links to the Audio, Sneakers and Home collections. Use the arrows or dots, swipe horizontally or focus the carousel and press the left or right arrow key. Slides change only when you choose and switch instantly with reduced motion enabled.
+
 ## Try the demo
 
 1. Open [Morrow](http://127.0.0.1:4387/#shop) and select **Ask Mira**. Try “Headphones under ₹10,000” or “Compare Arc and Moss”. The shopping assistant uses the same catalog as the store. Checkout is simulated. The browser stores wishlist IDs locally.
@@ -67,6 +73,18 @@ Follow the [Night Shift rules](https://www.wemakedevs.org/hackathons/nightshift/
 
 ## Development and credits
 
-Tirion Code was the primary coding tool for the plan, SDK replay and recovery adapter, Omega workflow, investigation, quality check, import validation, store, chat, dashboard and handover report, including tests. OpenAI Codex coordinated the work, researched the event, configured dependencies, integrated the server, expanded catalog search, implemented scheduling, refined the interface and ran additional tests and browser checks. Tirion wrote the adapter during development. The demo tests it without granting shoppers coding access.
+**Tirion** was the main coding tool. It wrote the SDK replay, recovery adapter, Omega workflow and reports, validation, chat, dashboard and gate verifier. It also built the React storefront, including the `Campaign` component, animation timeline, responsive styles and acceptance tests.
 
-The six featured products use generated imagery. Additional sample descriptions and thumbnails are from [DummyJSON Products](https://dummyjson.com/docs/products). Sellers, prices and ratings are illustrative. The app uses Inter, Lucide and Anime.js. The MIT license covers original project code. Third-party assets, dependencies and names retain their own terms. Review or replace sample media before public distribution.
+**OpenAI Codex** coordinated setup and testing, integrated the server and shop, and staged the interface. It contributed the initial styles, night scheduler, expanded catalog, visuals, an earlier header, filters and cart animation.
+
+The demo uses a prewritten adapter. The agents run deterministically by default. Signed-in Tirion review is optional.
+
+OpenAI’s image generator produced the three campaign panoramas. The six featured products also use generated images. Other descriptions and thumbnails come from [DummyJSON Products](https://dummyjson.com/docs/products). The listings, sellers, prices and ratings are examples.
+
+The app uses Inter, Lucide and [Anime.js](https://github.com/juliangarnier/anime). The StopSlopAI resource helped identify Anime.js. The MIT license covers original project code. Third-party assets, dependencies and names retain their own terms. Review media permissions before distribution.
+
+### Record the demo
+
+1. Show `web/Campaign.jsx` beside Morrow. Step through the three slides, open Sneakers and narrow the viewport to show the responsive layout.
+2. With dependencies installed, run `node --test test/storefront.test.mjs`. Capture the results for all 52 title searches, filters, sorting, collections, server-rendered controls and three PNGs served on a temporary loopback port. Show motion and gestures live because the tests do not exercise them.
+3. Show `src/adapter.mjs` and follow the interrupted save demo above. Record the execution count and whether the next message can proceed before and after repair. Show the explicit retry, dashboard entry and `morning.md`. Redact identifying details. The demo does not prove that a shift finished or the cloud gate passed.

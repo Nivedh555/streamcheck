@@ -1,8 +1,8 @@
 .mira {
-  --accent: #5c48e6;
-  --ink: #201f29;
-  --muted: #676572;
-  --line: #e6e4e2;
+  --accent: #204ffc;
+  --ink: #101114;
+  --muted: #5e6470;
+  --line: #e4e6eb;
   position: fixed;
   z-index: 80;
   right: clamp(12px, 2vw, 32px);
@@ -15,11 +15,11 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 24px;
-  background: #faf9f6;
+  background: #f6f8fb;
   color: var(--ink);
   font: 400 14px/1.5 'Inter Variable', Inter, sans-serif;
   text-align: left;
-  box-shadow: 0 22px 70px #211e4026, 0 4px 16px #211e400d;
+  box-shadow: 0 16px 56px #12244a24;
   color-scheme: light;
 }
 .mira, .mira * { box-sizing: border-box; }
@@ -54,12 +54,15 @@
 .mira .mira-user { margin-left: auto; border: none; border-radius: 17px 17px 4px; color: white; background: var(--accent); }
 .mira .mira-prompts { display: flex; gap: 6px; flex-wrap: wrap; }
 .mira .mira-prompts button {
-  background: #f2f0ff; color: #4936bc; border: 1px solid #ded9ff; font-size: 13px; padding: 7px 12px; border-radius: 20px;
+  background: #e8f0ff; color: #123bc9; border: 1px solid #d3e2ff; font-size: 13px; padding: 7px 12px; border-radius: 20px;
 }
 .mira .mira-product { display: flex; align-items: center; padding: 3px; border: 1px solid var(--line); background: white; border-radius: 15px; }
 .mira .mira-product button:first-child { flex: 1; min-width: 0; text-align: left; font-size: 13px; }
-.mira .mira-product span { margin-right: auto; }
-.mira .mira-product button:last-child { margin: 0 4px; color: var(--accent); }
+.mira .mira-product .photo { width: 52px; border-radius: 10px; }
+.mira .mira-product span { min-width: 0; margin-right: auto; }
+.mira .mira-product b { display: block; font-weight: 650; line-height: 1.35; letter-spacing: -.015em; }
+.mira .mira-product button:last-child { flex: none; width: 42px; height: 42px; color: var(--accent); border-radius: 50%; }
+.mira header button { width: 42px; height: 42px; border-radius: 50%; }
 .mira .mira-issue, .mira .mira-success { border-radius: 12px; padding: 11px 12px; font-size: 13px; }
 .mira .mira-issue { background: #fff0dc; color: #85410f; }
 .mira .mira-success { display: flex; align-items: center; gap: 6px; background: #e5f5ef; color: #17614b; }
@@ -78,27 +81,30 @@
 .mira [role=switch] span::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: white; }
 .mira [aria-checked=true] span { background: var(--accent); justify-content: flex-end; }
 .mira form {
-  display: flex; align-items: center; padding: 6px; margin: 12px 0 0; background: #faf9f6;
+  display: flex; align-items: center; padding: 6px; margin: 12px 0 0; background: #f6f8fb;
   border: 1px solid #dcdad8; border-radius: 16px;
 }
-.mira form:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px #5c48e614; }
+.mira form:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px #204ffc14; }
 .mira form input { flex: 1; min-width: 0; padding: 6px; outline: none; }
 .mira form input::placeholder { color: var(--muted); }
 .mira form button { width: 36px; height: 36px; }
 @media (hover: hover) {
-  .mira button:enabled:hover { background-color: #ebe8ff; color: #4431c1; }
-  .mira .mira-action:enabled:hover, .mira form button:enabled:hover { background: #4935cb; color: white; }
+  .mira button:enabled:hover { background-color: #e8f0ff; color: #123bc9; }
+  .mira .mira-action:enabled:hover, .mira form button:enabled:hover { background: #123bc9; color: white; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .mira button { transition: background-color .15s, color .15s; }
 }
 @media (max-width: 460px) {
-  .mira { bottom: 0; right: 0; border-radius: 22px 22px 0 0; }
+  .mira { bottom: 0; right: 0; width: 100%; max-height: 96dvh; border-radius: 22px 22px 0 0; }
+  .mira .mira-product button:first-child > svg { display: none; }
+  .mira .mira-options button { min-height: 40px; font-size: 13px; }
   .mira > footer { padding: 6px 12px max(12px, env(safe-area-inset-bottom)); }
   .mira form input { font-size: 16px; }
   .mira .mira-log { padding: 12px; }
 }
 @media (max-height: 520px) {
+  .mira { max-height: 100dvh; bottom: 0; }
   .mira > header, .mira > footer { padding: 4px 12px; }
   .mira header small { display: none; }
   .mira form { margin-top: 4px; padding: 2px; }

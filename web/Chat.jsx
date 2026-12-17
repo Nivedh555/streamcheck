@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Activity, ArrowUp, Check, ChevronRight, Heart, Sparkles, X } from 'lucide-react';
 import './chat.css';
 import { animate } from 'animejs';
+import { Photo } from './Photo.jsx';
 
 const demo = 'Save Arc Headphones';
 const prompts = ['Headphones under ₹10,000', 'Compare Arc and Moss', 'Return policy'];
@@ -102,7 +103,7 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
     const opener = document.activeElement;
     input.current.focus({ preventScroll: true });
     const escape = event => {
-      if (event.key === 'Escape' && !event.defaultPrevented && !event.isComposing) closeRef.current();
+      if (event.key === 'Escape' && !event.defaultPrevented && !event.isComposing && !document.querySelector('dialog[open]')) closeRef.current();
     };
     document.addEventListener('keydown', escape);
     // Defer the initial turn so a Strict Mode effect replay cannot submit twice.
@@ -153,7 +154,7 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
             const product = products.find(p => p.id === id);
             return product && <div className="mira-product" key={id}>
               <button onClick={() => onProduct(id)}>
-                <span><small>{product.dept}</small><b>{product.name}</b></span>
+                <Photo product={product}/><span><small>{product.dept}</small><b>{product.name}</b></span>
                 {rupees.format(product.price)}<ChevronRight size={15} />
               </button>
               <button aria-label={`Save ${product.name}`} title="Save to wishlist" disabled={disabled}
@@ -193,7 +194,7 @@ export default function Chat({ products, close, onProduct, onSave, onLab, initia
         }
       }}>
         <input ref={input} aria-label="Message Mira" maxLength={350} disabled={blocked} value={draft}
-          placeholder={blocked ? 'Blocked · Run StreamCheck to continue' : 'Ask Mira or say “Save Arc Headphones”'}
+          placeholder={blocked ? 'Blocked · Run StreamCheck' : 'Ask Mira about a product'}
           onChange={event => setDraft(event.target.value)} />
         <button type="submit" aria-label="Send message" disabled={disabled || !draft.trim()}><ArrowUp size={19} /></button>
       </form>

@@ -5,6 +5,7 @@ import {root} from './run.mjs';
 import {endpoint} from './api.mjs';
 import {recover} from './queue.mjs';
 const files=new Map([
+ ...['arc','run','home'].map(name=>['/hero-'+name+'.png',['public/hero-'+name+'.png','image/png']]),
  ['/',['public/index.html','text/html; charset=utf-8']],
  ['/app.js',['.state/dist/app.js','text/javascript']],
  ['/app.css',['.state/dist/app.css','text/css']],
