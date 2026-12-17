@@ -1,0 +1,25 @@
+{
+  "traces": [
+    {
+      "id": "cut-short",
+      "label": "Save cut short",
+      "owner": "server",
+      "events": [
+        { "type": "start" },
+        { "type": "tool-input-available", "toolCallId": "a", "toolName": "saveNote", "input": {} },
+        { "type": "finish", "finishReason": "length" }
+      ]
+    },
+    {
+      "id": "normal",
+      "label": "Successful save",
+      "owner": "server",
+      "events": [
+        { "type": "start" },
+        { "type": "tool-input-available", "toolCallId": "b", "toolName": "saveNote", "input": {} },
+        { "type": "tool-output-available", "toolCallId": "b" },
+        { "type": "finish", "finishReason": "stop" }
+      ]
+    }
+  ]
+}

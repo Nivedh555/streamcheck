@@ -1,0 +1,26 @@
+[
+  {
+    "title": "AI SDK issue #22912: skipped executable tools",
+    "url": "https://github.com/vercel/ai/issues/22912",
+    "detail": "The October 11 audit finding describes executable tools skipped on length, error, content-filter or other finishes. It is a related report, not proof of the cause here.",
+    "terms": ["length", "error", "content-filter", "other", "skipped", "interruption"]
+  },
+  {
+    "title": "AI SDK: Missing tool results error",
+    "url": "https://ai-sdk.dev/docs/troubleshooting/missing-tool-results-error",
+    "detail": "Tool calls need corresponding results in the conversation history before the next model turn.",
+    "terms": ["next-turn", "accepted", "AI_MissingToolResultsError", "stop", "tool-calls"]
+  },
+  {
+    "title": "AI SDK UI: Chatbot tool usage",
+    "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-tool-usage",
+    "detail": "A client-side tool that requires user interaction waits for the user's response before the UI supplies its result.",
+    "terms": ["client", "deferred", "confirmation"]
+  },
+  {
+    "title": "AI SDK pull request #22932: skipped tool calls",
+    "url": "https://github.com/vercel/ai/pull/22932",
+    "detail": "This pull request proposes handling skipped tool calls. The local replay tests the app adapter independently of that proposal.",
+    "terms": ["skipped", "output-error"]
+  }
+]

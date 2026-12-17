@@ -1,0 +1,83 @@
+@font-face{font-family:Inter;src:url('/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{color:#1c1c26;background:#fff;-webkit-font-smoothing:antialiased}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #705bfb;outline-offset:3px}button:disabled{cursor:wait}
+.shop{--purple:#5742df;--soft:#f5f5f8;--line:#e9e8ee;min-height:100vh;padding-bottom:100px}
+.shop .wrap{width:min(92%,1320px);margin:auto}
+.shop button{background:none;border:0;padding:0;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:background .18s,color .18s}
+.shop svg{width:20px;height:20px;stroke-width:1.9;flex-shrink:0}
+.shop .mast{border-bottom:1px solid var(--line)}
+.shop .headrow{display:flex;align-items:center;gap:15px;height:80px}
+.shop .brand{font-size:27px;font-weight:810;letter-spacing:-1.6px;gap:9px;margin-right:clamp(8px,3vw,45px)}
+.shop .brand svg{width:36px;height:36px;padding:7px;border-radius:12px;background:var(--purple);stroke-width:2}
+.shop .search{height:46px;flex:1;display:flex;align-items:center;gap:12px;padding-left:17px;background:var(--soft);border-radius:12px;color:#676874;min-width:60px}
+.shop .search input{background:transparent;border:0;flex:1;font-size:14px;min-width:0;color:#21212a}
+.shop .search:focus-within{box-shadow:0 0 0 2px var(--purple)}
+.shop .search input:focus{outline:0}
+.shop .search button,.shop .icon,.shop .heart,.shop .add{width:44px;height:44px;border-radius:50%;position:relative}
+.shop .ask,.shop .floatAsk{background:#f0edff;color:#513ad1;border-radius:24px;height:44px;padding:0 18px;font-size:14px;font-weight:650;white-space:nowrap}
+.shop .ask{margin-left:clamp(4px,2vw,40px)}
+.shop .icon:hover,.shop .add:hover,.shop .secondary:hover,.shop .ask:hover{background:#e8e5ff;color:var(--purple)}
+.shop .icon svg{width:23px;height:23px}
+.shop .icon sup{position:absolute;top:0;right:0;min-width:18px;height:18px;background:var(--purple);color:white;border-radius:100%;display:grid;place-items:center;font-size:11px}
+.shop .depts{display:flex;gap:clamp(15px,2vw,40px);align-items:center;overflow:auto;scrollbar-width:none;white-space:nowrap}
+.shop .depts button{font-size:14px;color:#595963;height:58px;position:relative}
+.shop .depts svg{width:17px}
+.shop .depts button:is(:hover,.active){color:#16161f;font-weight:700}
+.shop .depts .labLink{margin-left:auto;color:var(--purple);font-weight:650}
+.shop .hero{position:relative;isolation:isolate;border-radius:21px;overflow:hidden;background:linear-gradient(115deg,#f4ebe2,#e7dad1 76%,#efe5df);min-height:288px;display:flex;align-items:center}
+.shop .hero:before{content:"";position:absolute;inset:-160% -24% -150% 24%;background:repeating-radial-gradient(ellipse 36% 62% at 50% 50%,transparent 0 24px,#fffcf67d 24px 25px,transparent 25px 36px);transform:rotate(-22deg);mask-image:linear-gradient(90deg,transparent,black 27%);z-index:-2}
+.shop .heroArt{width:clamp(310px,33vw,450px);position:absolute;right:7%;top:50%;margin-top:min(-155px,-16vw);transform:rotate(12deg);mix-blend-mode:multiply;z-index:-1}
+.shop .heroArt .photo{width:100%;filter:contrast(1.15) brightness(1.12);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 85%,transparent)}
+.shop .heroCopy{padding:clamp(30px,3.6vw,62px) 5%}
+.shop .eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:2.1px;font-weight:700;text-transform:uppercase;color:#685448}
+.shop .eyebrow:before{content:"";display:inline-block;width:26px;height:1px;background:currentColor}
+.shop h1{margin:14px 0 10px;font-size:clamp(38px,4.5vw,70px);line-height:1.03;letter-spacing:-.064em;font-weight:730;color:#25211e}
+.shop .heroCopy p{color:#594f48;margin:0 0 26px;font-size:clamp(14px,1.18vw,18px);line-height:1.5}
+.shop .primary,.shop .secondary{background:#222027;color:white;font-weight:600;border-radius:30px;font-size:14px;padding:0 21px;min-height:45px}
+.shop .primary:hover{background:var(--purple)}
+.shop .secondary{background:var(--soft);color:#26232e;margin:5px;padding-inline:15px}
+.shop .bar,.shop .pfoot,.shop .sheet header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.shop .bar{margin:32px 0 18px}
+.shop h2{margin:0;font-size:clamp(22px,2.1vw,32px);font-weight:690;letter-spacing:-.05em}
+.shop select{max-width:45%;border:1px solid #dddde4;border-radius:10px;font-size:13px;background:white;padding:10px 12px}
+.shop .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px 18px}
+.shop .product{position:relative;min-width:0}
+.shop .pic,.shop .photo{display:grid;width:100%;aspect-ratio:1;border-radius:15px;overflow:hidden;background:#f5f5f6;place-items:center}
+.shop .tile{background-image:url('/catalog.png');background-size:300% 200%}
+.shop .photo img{width:88%;height:auto;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.shop .pic .photo{transition:scale .4s ease}
+.shop .pic:hover .photo{scale:1.06}
+.shop .heart{position:absolute;right:7px;top:7px;background:#ffffffe3;width:36px;height:36px;box-shadow:0 1px 4px #19132809}
+.shop .heart svg{width:17px}
+.shop .selected,.shop .heart:hover{color:#cd305e}
+.shop .seller{display:block;margin-top:14px;font-size:12px;color:#696978}
+.shop .title{display:block;text-align:left;font-size:15px;line-height:1.35;letter-spacing:-.025em;margin-top:5px;font-weight:620;overflow-wrap:anywhere}
+.shop .title:hover{color:var(--purple)}
+.shop .pfoot{margin-top:5px}
+.shop .pfoot strong{font-size:17px;letter-spacing:-.025em}
+.shop .add{width:36px;height:36px;border:1px solid #dbdbe4}
+.shop .floatAsk{background:var(--purple);color:white;position:fixed;bottom:24px;right:24px;padding:0 24px;height:52px;box-shadow:0 8px 25px #3722aa47;z-index:10}
+.shop .floatAsk:hover{background:#3924b2}
+.shop .sheet{border:none;width:min(540px,94%);border-radius:22px;padding:24px;box-shadow:0 20px 100px #16112229;max-height:92dvh;color:inherit}
+.shop .sheet::backdrop{background:#12101d6b;backdrop-filter:blur(4px)}
+.shop .sheet header{margin-bottom:18px}
+.shop .sheet p{line-height:1.55;color:#535460;font-size:15px}
+.shop .sheet>.photo{width:min(265px,66%);margin:auto}
+.shop .line,.shop .qty{display:flex;align-items:center;gap:10px;font-size:14px}
+.shop .line{border-block-start:1px solid var(--line);padding:15px 0;flex-wrap:wrap}
+.shop .line .photo{width:66px}
+.shop .line>div:nth-child(2){flex:1;min-width:105px}
+.shop .qty button{padding:8px;border-radius:50%;background:var(--soft)}
+.shop .qty{margin-top:9px}
+.shop .qty svg{width:14px;height:14px}
+@media(max-width:1040px){.shop .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.shop .heroArt{right:2%}.shop .headrow{gap:8px}.shop .depts button{font-size:13px}}
+@media(max-width:820px){.shop .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.shop .heroCopy{width:58%}.shop .heroArt{right:-3%}.shop .headrow{display:flex;flex-wrap:wrap;height:auto;padding:12px 0}.shop .search{order:3;flex-basis:100%}.shop .brand{margin-right:auto}.shop .ask{margin:0}.shop .depts{gap:22px}.shop .depts .labLink{order:-1;margin-left:0}.shop .heroArt .photo{filter:brightness(1.15)}}
+@media(max-width:580px){.shop .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.shop .brand{font-size:21px;gap:6px}.shop .brand svg{width:30px;height:30px}.shop .headrow{gap:2px}.shop .ask{font-size:13px;padding:0 10px;gap:4px;height:38px}.shop .hero{min-height:240px}.shop .heroArt{width:56vw;right:-11%;margin-top:-25vw}.shop .heroCopy{width:65%;padding:24px 5%}.shop .heroCopy p{font-size:13px;margin-bottom:14px}.shop .hero h1{font-size:32px}.shop .eyebrow{font-size:9px;letter-spacing:1.1px}.shop .primary{font-size:13px;padding:0 14px}.shop .hero .primary{gap:5px}.shop .bar{margin:24px 0 15px}.shop .floatAsk{bottom:14px;right:14px}.shop .depts button{height:48px}.shop .title{font-size:14px}.shop .wrap{width:93%}.shop .search input{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.shop .pic{display:block;position:relative}
+.shop .pic .photo{position:absolute;inset:0;width:100%;height:100%}
+.shop .photo img{width:88%;height:88%;object-fit:contain}
+.shop .brand svg{fill:none}
+.shop .grid .product .pic{background:#f5f5f6}
+@media(min-width:1440px){.shop .heroArt{margin-top:-222px}}
+@media(max-width:370px){.shop .ask svg{display:none}.shop .brand{font-size:20px}.shop .primary{padding-inline:9px}}
+.shop .shopFoot{margin-top:38px;padding:22px 0;border-top:1px solid var(--line);color:#625f70;font-size:13px}

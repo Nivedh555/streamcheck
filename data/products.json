@@ -1,0 +1,670 @@
+[
+  {
+    "id": "1",
+    "name": "Essence Mascara Lash Princess",
+    "category": "Beauty",
+    "price": 390,
+    "brand": "Essence",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "features": [
+      "beauty"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.2,
+    "thumbnail": "/products/1.webp"
+  },
+  {
+    "id": "3",
+    "name": "Powder Canister",
+    "category": "Beauty",
+    "price": 499,
+    "brand": "Velvet Touch",
+    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+    "features": [
+      "beauty"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.4,
+    "thumbnail": "/products/3.webp"
+  },
+  {
+    "id": "4",
+    "name": "Red Lipstick",
+    "category": "Beauty",
+    "price": 650,
+    "brand": "Chic Cosmetics",
+    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    "features": [
+      "beauty"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.5,
+    "thumbnail": "/products/4.webp"
+  },
+  {
+    "id": "6",
+    "name": "Calvin Klein CK One",
+    "category": "Beauty",
+    "price": 3450,
+    "brand": "Calvin Klein",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "features": [
+      "fragrances"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.7,
+    "thumbnail": "/products/6.webp"
+  },
+  {
+    "id": "8",
+    "name": "Dior J'adore",
+    "category": "Beauty",
+    "price": 9890,
+    "brand": "Dior",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "features": [
+      "fragrances"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.9,
+    "thumbnail": "/products/8.webp"
+  },
+  {
+    "id": "10",
+    "name": "Gucci Bloom Eau de",
+    "category": "Beauty",
+    "price": 7950,
+    "brand": "Gucci",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "features": [
+      "fragrances"
+    ],
+    "seller": "Blush Studio",
+    "rating": 4.2,
+    "thumbnail": "/products/10.webp"
+  },
+  {
+    "id": "12",
+    "name": "Annibale Colombo Sofa",
+    "category": "Home",
+    "price": 49999,
+    "brand": "Annibale Colombo",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "features": [
+      "furniture"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.4,
+    "thumbnail": "/products/12.webp"
+  },
+  {
+    "id": "13",
+    "name": "Bedside Table African Cherry",
+    "category": "Home",
+    "price": 7999,
+    "brand": "Furniture Co.",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "features": [
+      "furniture"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.5,
+    "thumbnail": "/products/13.webp"
+  },
+  {
+    "id": "14",
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "category": "Home",
+    "price": 8900,
+    "brand": "Knoll",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "features": [
+      "furniture"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.6,
+    "thumbnail": "/products/14.webp"
+  },
+  {
+    "id": "27",
+    "name": "Honey Jar",
+    "category": "Groceries",
+    "price": 320,
+    "brand": "The Daily Pantry",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.1,
+    "thumbnail": "/products/27.webp"
+  },
+  {
+    "id": "29",
+    "name": "Juice",
+    "category": "Groceries",
+    "price": 99,
+    "brand": "The Daily Pantry",
+    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.3,
+    "thumbnail": "/products/29.webp"
+  },
+  {
+    "id": "30",
+    "name": "Kiwi",
+    "category": "Groceries",
+    "price": 290,
+    "brand": "The Daily Pantry",
+    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.4,
+    "thumbnail": "/products/30.webp"
+  },
+  {
+    "id": "33",
+    "name": "Mulberry",
+    "category": "Groceries",
+    "price": 179,
+    "brand": "The Daily Pantry",
+    "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.7,
+    "thumbnail": "/products/33.webp"
+  },
+  {
+    "id": "34",
+    "name": "Nescafe Coffee",
+    "category": "Groceries",
+    "price": 425,
+    "brand": "The Daily Pantry",
+    "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.8,
+    "thumbnail": "/products/34.webp"
+  },
+  {
+    "id": "35",
+    "name": "Potatoes",
+    "category": "Groceries",
+    "price": 49,
+    "brand": "The Daily Pantry",
+    "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+    "features": [
+      "groceries"
+    ],
+    "seller": "The Daily Pantry",
+    "rating": 4.9,
+    "thumbnail": "/products/35.webp"
+  },
+  {
+    "id": "45",
+    "name": "House Showpiece Plant",
+    "category": "Home",
+    "price": 799,
+    "brand": "Room & Co.",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "features": [
+      "home",
+      "decoration"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.1,
+    "thumbnail": "/products/45.webp"
+  },
+  {
+    "id": "46",
+    "name": "Plant Pot",
+    "category": "Home",
+    "price": 590,
+    "brand": "Room & Co.",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "features": [
+      "home",
+      "decoration"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.2,
+    "thumbnail": "/products/46.webp"
+  },
+  {
+    "id": "47",
+    "name": "Table Lamp",
+    "category": "Home",
+    "price": 2199,
+    "brand": "Room & Co.",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "features": [
+      "home",
+      "decoration"
+    ],
+    "seller": "Room & Co.",
+    "rating": 4.3,
+    "thumbnail": "/products/47.webp"
+  },
+  {
+    "id": "78",
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "category": "Electronics",
+    "price": 129990,
+    "brand": "Apple",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "features": [
+      "laptops"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.7,
+    "thumbnail": "/products/78.webp"
+  },
+  {
+    "id": "79",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "category": "Electronics",
+    "price": 88990,
+    "brand": "Asus",
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+    "features": [
+      "laptops"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.8,
+    "thumbnail": "/products/79.webp"
+  },
+  {
+    "id": "81",
+    "name": "Lenovo Yoga 920",
+    "category": "Electronics",
+    "price": 65999,
+    "brand": "Lenovo",
+    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+    "features": [
+      "laptops"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.1,
+    "thumbnail": "/products/81.webp"
+  },
+  {
+    "id": "83",
+    "name": "Blue & Black Check Shirt",
+    "category": "Fashion",
+    "price": 1299,
+    "brand": "Fashion Trends",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "features": [
+      "mens",
+      "shirts"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.3,
+    "thumbnail": "/products/83.webp"
+  },
+  {
+    "id": "87",
+    "name": "Men Check Shirt",
+    "category": "Fashion",
+    "price": 1250,
+    "brand": "Urban Chic",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "features": [
+      "mens",
+      "shirts"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.7,
+    "thumbnail": "/products/87.webp"
+  },
+  {
+    "id": "88",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "category": "Fashion",
+    "price": 9899,
+    "brand": "Nike",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "features": [
+      "mens",
+      "shoes"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.8,
+    "thumbnail": "/products/88.webp"
+  },
+  {
+    "id": "90",
+    "name": "Puma Future Rider Trainers",
+    "category": "Fashion",
+    "price": 4799,
+    "brand": "Puma",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "features": [
+      "mens",
+      "shoes"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.1,
+    "thumbnail": "/products/90.webp"
+  },
+  {
+    "id": "91",
+    "name": "Sports Sneakers Off White & Red",
+    "category": "Fashion",
+    "price": 3450,
+    "brand": "Off White",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "features": [
+      "mens",
+      "shoes"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.2,
+    "thumbnail": "/products/91.webp"
+  },
+  {
+    "id": "93",
+    "name": "Brown Leather Belt Watch",
+    "category": "Fashion",
+    "price": 1899,
+    "brand": "Fashion Timepieces",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "features": [
+      "mens",
+      "watches"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.4,
+    "thumbnail": "/products/93.webp"
+  },
+  {
+    "id": "99",
+    "name": "Amazon Echo Plus",
+    "category": "Electronics",
+    "price": 8299,
+    "brand": "Amazon",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.1,
+    "thumbnail": "/products/99.webp"
+  },
+  {
+    "id": "100",
+    "name": "Apple Airpods",
+    "category": "Electronics",
+    "price": 10900,
+    "brand": "Apple",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.2,
+    "thumbnail": "/products/100.webp"
+  },
+  {
+    "id": "101",
+    "name": "Apple AirPods Max Silver",
+    "category": "Electronics",
+    "price": 42990,
+    "brand": "Apple",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.3,
+    "thumbnail": "/products/101.webp"
+  },
+  {
+    "id": "102",
+    "name": "Apple Airpower Wireless Charger",
+    "category": "Electronics",
+    "price": 3390,
+    "brand": "Apple",
+    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.4,
+    "thumbnail": "/products/102.webp"
+  },
+  {
+    "id": "103",
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "category": "Electronics",
+    "price": 8900,
+    "brand": "Apple",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.5,
+    "thumbnail": "/products/103.webp"
+  },
+  {
+    "id": "104",
+    "name": "Apple iPhone Charger",
+    "category": "Electronics",
+    "price": 1800,
+    "brand": "Apple",
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.6,
+    "thumbnail": "/products/104.webp"
+  },
+  {
+    "id": "106",
+    "name": "Apple Watch Series 4 Gold",
+    "category": "Electronics",
+    "price": 23990,
+    "brand": "Apple",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.8,
+    "thumbnail": "/products/106.webp"
+  },
+  {
+    "id": "107",
+    "name": "Beats Flex Wireless Earphones",
+    "category": "Electronics",
+    "price": 3590,
+    "brand": "Beats",
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "features": [
+      "mobile",
+      "accessories"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.9,
+    "thumbnail": "/products/107.webp"
+  },
+  {
+    "id": "123",
+    "name": "iPhone 13 Pro",
+    "category": "Electronics",
+    "price": 59990,
+    "brand": "Apple",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "features": [
+      "smartphones"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.7,
+    "thumbnail": "/products/123.webp"
+  },
+  {
+    "id": "140",
+    "name": "Basketball",
+    "category": "Sports",
+    "price": 1150,
+    "brand": "Active Supply",
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "features": [
+      "sports",
+      "accessories"
+    ],
+    "seller": "Active Supply",
+    "rating": 4.6,
+    "thumbnail": "/products/140.webp"
+  },
+  {
+    "id": "143",
+    "name": "Cricket Bat",
+    "category": "Sports",
+    "price": 2890,
+    "brand": "Active Supply",
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "features": [
+      "sports",
+      "accessories"
+    ],
+    "seller": "Active Supply",
+    "rating": 4.9,
+    "thumbnail": "/products/143.webp"
+  },
+  {
+    "id": "147",
+    "name": "Football",
+    "category": "Sports",
+    "price": 799,
+    "brand": "Active Supply",
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "features": [
+      "sports",
+      "accessories"
+    ],
+    "seller": "Active Supply",
+    "rating": 4.4,
+    "thumbnail": "/products/147.webp"
+  },
+  {
+    "id": "152",
+    "name": "Tennis Racket",
+    "category": "Sports",
+    "price": 2690,
+    "brand": "Active Supply",
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "features": [
+      "sports",
+      "accessories"
+    ],
+    "seller": "Active Supply",
+    "rating": 4.9,
+    "thumbnail": "/products/152.webp"
+  },
+  {
+    "id": "155",
+    "name": "Classic Sun Glasses",
+    "category": "Fashion",
+    "price": 1199,
+    "brand": "Fashion Shades",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "features": [
+      "sunglasses"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.3,
+    "thumbnail": "/products/155.webp"
+  },
+  {
+    "id": "159",
+    "name": "iPad Mini 2021 Starlight",
+    "category": "Electronics",
+    "price": 42900,
+    "brand": "Apple",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "features": [
+      "tablets"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.7,
+    "thumbnail": "/products/159.webp"
+  },
+  {
+    "id": "160",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "Electronics",
+    "price": 43999,
+    "brand": "Samsung",
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "features": [
+      "tablets"
+    ],
+    "seller": "Circuit Lane",
+    "rating": 4.8,
+    "thumbnail": "/products/160.webp"
+  },
+  {
+    "id": "172",
+    "name": "Blue Women's Handbag",
+    "category": "Fashion",
+    "price": 2790,
+    "brand": "Fashionista",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "features": [
+      "womens",
+      "bags"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.2,
+    "thumbnail": "/products/172.webp"
+  },
+  {
+    "id": "174",
+    "name": "Prada Women Bag",
+    "category": "Fashion",
+    "price": 8400,
+    "brand": "Prada",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "features": [
+      "womens",
+      "bags"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.4,
+    "thumbnail": "/products/174.webp"
+  },
+  {
+    "id": "175",
+    "name": "White Faux Leather Backpack",
+    "category": "Fashion",
+    "price": 1799,
+    "brand": "Urban Chic",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "features": [
+      "womens",
+      "bags"
+    ],
+    "seller": "Threadhouse",
+    "rating": 4.5,
+    "thumbnail": "/products/175.webp"
+  }
+]

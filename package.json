@@ -1,0 +1,35 @@
+{
+  "name": "streamcheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Replay chatbot failures across AI SDK versions and verify a safe recovery.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@future-agi/omega-core": "1.5.0",
+    "@future-agi/omega-memory": "1.5.0",
+    "@future-agi/omega-sdk": "1.5.0",
+    "ai-new": "npm:ai@7.1.10",
+    "ai-old": "npm:ai@7.0.137",
+    "animejs": "4.2.2",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "test": "node --test",
+    "demo": "node --env-file-if-exists=.env src/cli.mjs",
+    "night": "node --env-file-if-exists=.env src/night.mjs",
+    "build": "node web/build.mjs",
+    "prestart": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
